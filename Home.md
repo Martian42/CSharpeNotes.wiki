@@ -21,6 +21,8 @@
 
 ### Useful `function`syntax
 
+`void` is a return type used to specify that the method doesn't return a value.
+
 ### Useful `loop` syntax
 
 `foreach` is used to loop over a `list<T>`. i.e. `foreach (var special in specials){}` loops each `special` variable in a list called `specials`
